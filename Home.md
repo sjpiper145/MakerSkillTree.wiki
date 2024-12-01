@@ -62,7 +62,7 @@ Icons from [Icons8](https://icons8.com/), and some self-made
 
 
 # How to submit a Bug Fix
-Bug fixers may contribute this feedback as an issue in Github with 'Bug Fix' in the title, and could include wording changes, spelling errors (Americanised spelling), icon change suggestions or anything else that should be fixed.  Bug fixers can receive a contributor sticker in the mail if they wish.
+Bug fixers may contribute this feedback as an issue or pull request in Github with 'Bug Fix' in the title, and could include wording changes, spelling errors (Americanised spelling), icon change suggestions or anything else that should be fixed.  Bug fixers can receive a contributor sticker in the mail if they wish.
 
 # How to Peer Review a Skill Tree
 Peer reviewers must be an expert in the skill area and contribute detailed feedback, including making sure that:
