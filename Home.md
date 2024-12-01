@@ -10,6 +10,12 @@ This wiki is a guide on how to contribute to the project through bug requests, n
 
 Using this workflow it avoids re-translating skill trees that are not polished or reviewed by other experts. This system was not implemented from the start and you may find translated works that are not up to date with the final file in the repository that need re-translation.  You might also find some skill areas that do not yet have an SVG file compatible with the Skill Tree Generator and I am working on adding these, and they can also be submitted. Bug fixes are accepted at any stage in the process. You can check the progress of each tree in the table in the Readme on the front page. 
 
+# Skill Tree Contributor Rewards
+
+If you'd like to contribute a new skill tree, bug fix, peer review or translation, you can receive a holographic contributor sticker in the mail as a thanks for your help.  
+
+![2024-07-24_18 25 18](https://github.com/user-attachments/assets/5a4a53af-27cc-4559-90b5-e9e21cd182aa)
+
 # How to Create a New Skill Tree 
 
 If you've got a skill area you're an expert in that's not covered by the repository, feel free to submit a new skill tree.  Use the [Skill Tree Generator](https://schme16.github.io/MakerSkillTree-Generator/) to brainstorm your skill tiles.  To use the Skill Tree Generator, 
@@ -53,8 +59,6 @@ Header font: [Hansief](https://www.dafont.com/hansief.font)
 Text font: [Uniform Condensed Regular](https://befonts.com/uniform-pro-font-family.html)  
 Alternative text font: [Open Sans](https://fonts.google.com/specimen/Open+Sans)  
 Icons from [Icons8](https://icons8.com/), and some self-made  
-
-# Skill Tree Contributor Rewards
 
 
 # How to submit a Bug Fix
