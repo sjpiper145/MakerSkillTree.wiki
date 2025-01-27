@@ -1,6 +1,6 @@
 **How to make the most of the skill trees project with ethical considerations and recommended ways of working.**
 
-The Skill Trees project is about using gamification to help you find your skill levels, identify skill gaps and inspire you to try new things.  Using aspects of gamification like points, badging, leaderboards and progress bars can help you set goals and upskill. With a distraction free, on paper experience, the original intention of this project is to give users a chance to reflect and meditate on their current selves and their journey ahead.  
+The Skill Trees project is about using gamification to help you find your skill levels, identify skill gaps and to inspire you to try new things.  Using aspects of gamification like points, badging, leader boards and progress bars can help you set goals and upskill. With a distraction free, on paper experience, the original intention of this project is to give users a chance to reflect and meditate on their current selves and their journey ahead.  
 
 
 However, gamification can be used in ways that might incentivise short term growth but provide the wrong motivations for completion, negatively affecting growth journeys.  Addictive mechanics and dark gamification have no place within the skill trees project, and I’ve outlined some examples how to avoid this.  
@@ -8,7 +8,7 @@ However, gamification can be used in ways that might incentivise short term grow
 
 ## **Intrinsic motivation, not extrinsic motivation**
 Instead of: 
-“If you aren’t top 10 in the class leaderboard, you won’t make it onto the robotics team”
+“If you aren’t top 10 in the class leader board, you won’t make it onto the robotics team”
 Say something like: 
 “I see that you’re x points ahead of where you were last year, great work!”
 Or: 
@@ -20,7 +20,7 @@ Say something like:
 “Pick a skill and tile to start and work through at your own pace”
 
 Leaderboard mechanics should not be used to inspire toxic competition, but instead allow you to enjoy the social aspects of upskilling, including skill swaps and helping others grow their skills. 
-Everyone works at their own pace, and it’s important in the learning process to not ‘skim the surface’ all the time but get a chance to ‘deep dive’ for topics and projects that truly resonate with us.  Forcing time limits or offering large rewards on completion encourages abuse of the self grading system, and might encourage early completion of the failure related tiles, incentivising breaking parts or setting up machines to fail.  The idea of ‘speedrunning’ real life skills is a funny concept but not to be encouraged or incentivised.  Quality of work over quantity of work, and journey over destination.  
+Everyone works at their own pace, and it’s important in the learning process to not ‘skim the surface’ all the time but get a chance to ‘deep dive’ for topics and projects that truly resonate with us.  Forcing time limits or offering large rewards on completion encourages abuse of the self grading system, and might encourage early completion of the failure related tiles, incentivising breaking parts or setting up machines to fail.  The idea of ‘speed running’ real life skills is a funny concept but not to be encouraged or incentivised.  Quality of work over quantity of work, and journey over destination.  
 
 ## **Choice of flexibility, not rigidity**
 Instead of: 
