@@ -2,8 +2,11 @@
 ![Welcome to the Skill Trees Wiki-01-01-01-01](https://github.com/user-attachments/assets/d52fe5ba-4634-4fc0-9ca3-b03a753fae5e)
 
 
-# [✏️](https://emojipedia.org/pencil)[Learn how to Contribute to this project](https://github.com/sjpiper145/MakerSkillTree/wiki/How-to-Contribute-to-this-Project)
+# ✏️[Learn how to Contribute to this project](https://github.com/sjpiper145/MakerSkillTree/wiki/How-to-Contribute-to-this-Project)
 Find out how to contribute and contributor rewards available.
 
-# [🌿](https://emojipedia.org/herb#:~:text=An%20herb%2C%20a%20plant%20used,and%20plant%20life%20more%20generally.)[Skill Trees Project Ethos](https://github.com/sjpiper145/MakerSkillTree/wiki/Project-Ethos)
+# 🌿[Skill Trees Project Ethos](https://github.com/sjpiper145/MakerSkillTree/wiki/Project-Ethos)
 Find out how to make the most of the skill trees project with ethical considerations and recommended ways of working.
+
+# 🎓[Theory behind the Skill Trees Project](https://github.com/sjpiper145/MakerSkillTree/wiki/Theory-Behind-the-Skill-Trees-Project)
+More detail on the design choices and concepts behind this project
