@@ -72,6 +72,7 @@ Peer reviewers must be an expert in the skill area and contribute detailed feedb
 * Ordered correctly from basics at the base to advanced at the top
 * Weaker tiles that could be swapped for stronger tiles
 * If a skill tree is broad in topic, it is fine for it to have tiles that are in duplicate to subdisciplines in that topic.  For example, if both the Sports & Fitness and Running Skill trees have a 'Run 2kms' tile, this is fine.  
+* Consider using the [changelog](https://keepachangelog.com/en/1.0.0/) system to document your changes, including headings for 'Added', 'Changed' and 'Removed' with info on the decision.  
 
 Peer reviewers may contribute this feedback as an issue or pull request with a fixed .svg in Github with 'Peer review' in the title.  Peer reviewers can receive a contributor sticker in the mail if they wish.  If a skill tree has been peer reviewed twice, it is now ready for translation and indicates a high level of confidence in the content. 
 
