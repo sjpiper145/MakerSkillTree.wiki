@@ -1,6 +1,4 @@
-## Sponsor to unlock commercial software usage and high quality resources
-
-This project now has 50+ skill areas covered with printable skill tree templates, allowing individuals around the world to find out their skill level, skill gaps and get inspired to keep growing at no cost. Putting this many resources together has been a huge amount of work, and if you love this project I'd deeply appreciate it if you would consider sponsoring. It would mean a whole lot, and allow me to continue working sustainably on this project and growing these resources into the future. ✨
+## Sponsorship Benefits
 
 Supporting this project unlocks commercial software usage of the Skill Trees project by sponsoring at your business tier level, plus a range of high quality resources in a exclusive repository. Users who wish to unlock software privileges for the skill trees project must purchase a subscription tier based on their business type and size and agrees to be bound by the Licence Agreement.
 
