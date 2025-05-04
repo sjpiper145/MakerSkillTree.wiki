@@ -1,5 +1,5 @@
 ## Sponsorship Benefits
-By sponsoring this project, you can unlock high quality resources such as poster and sticker designs, and get the commercial licence for developing skill tracking software.  I'm grateful for any sponsorship to support the project and allow me to give more time to building better resources.
+By [sponsoring this project](https://github.com/sponsors/sjpiper145), you can unlock high quality resources such as poster and sticker designs, and get the commercial licence for developing skill tracking software.  I'm grateful for any sponsorship to support the project and allow me to give more time to building better resources.
 
 If you've ever dreamed about tracking your skills digitally, building portfolios and levelling yourself up this commercial licence unlocks your ability to build apps like these.  Users could find resources to help them learn, local opportunities to go to workshops, and find friends in their local area who might want to do a skill swap or work on a project together.  There's potential for affiliate marketing, advertising and paid subscription revenue.  
 
@@ -22,7 +22,7 @@ Print these out to use as physical stickers, or use as digital achievement badge
 
 ![Untitled-1-01](https://github.com/user-attachments/assets/01e1e11e-fa90-455e-b01b-2c2ee1241155)
 
-More goodies yet to be added, and happy to work with you on requests!
+Visit the [sponsorship page](https://github.com/sponsors/sjpiper145) to get started.  More goodies yet to be added, and happy to work with you on requests!
 
 
 
