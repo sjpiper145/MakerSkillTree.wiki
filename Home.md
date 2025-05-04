@@ -10,3 +10,6 @@ Find out how to make the most of the skill trees project with ethical considerat
 
 # 🎓[Theory Behind the Skill Trees Project](https://github.com/sjpiper145/MakerSkillTree/wiki/Theory-Behind-the-Skill-Trees-Project)
 More detail on the design choices and concepts behind this project
+
+# [💸 Project Sponsorship Benefits](https://github.com/sjpiper145/MakerSkillTree/wiki/%F0%9F%92%B8-Project-Sponsorship-Benefits)
+Get rewards for supporting the project and unlock your commercial software licence for skill trees project app development
