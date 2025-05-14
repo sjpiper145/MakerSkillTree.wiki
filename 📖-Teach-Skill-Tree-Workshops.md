@@ -8,7 +8,7 @@ Skill Trees are a perfect introduction to any topic you might like to teach.  It
 This example workshop presentation is ready to use, just fill in your own details and background in the first few slides, and edit the presentation to suit your use case.  You’ll also need the skill tree templates of your choice, and the Template Skill Tree (blank, for a goal setting activity.  
 
 You can make this workshop a short, 20-30 minute activity or a full 45 – 1hr session based how much discussion participants have between each activity.  
--	[Canva presentation link](https://www.canva.com/design/DAGH5LBZvWk/4abX3fbRtXzYU4xgG4TNtw/view?utm_content=DAGH5LBZvWk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h139115092a) Just make a free Canva account and edit 
+-	[Canva presentation link](https://www.canva.com/design/DAGH5LBZvWk/4abX3fbRtXzYU4xgG4TNtw/view?utm_content=DAGH5LBZvWk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h139115092a) (just make a free Canva account to edit) 
 -	[Powerpoint presentation download](https://www.dropbox.com/scl/fi/3qnsgg4hwpxi93y28awty/Skill-Trees-Workshop-Template.pptx?rlkey=1fqqeobz2qqrn7waxuc4syy2u&dl=0)
 
 ![image](https://github.com/user-attachments/assets/48900b90-c9f1-4387-9713-f44ce9c9f725)
