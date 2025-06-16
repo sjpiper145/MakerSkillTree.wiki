@@ -73,6 +73,7 @@ Peer reviewers must be an expert in the skill area and contribute detailed feedb
 * Weaker tiles that could be swapped for stronger tiles
 * If a skill tree is broad in topic, it is fine for it to have tiles that are in duplicate to subdisciplines in that topic.  For example, if both the Sports & Fitness and Running Skill trees have a 'Run 2kms' tile, this is fine.  
 * Submit your peer review with a [changelog](https://keepachangelog.com/en/1.0.0/), which can be automatically generated using the past and present SVG files from the [Skill Tree Generator](https://schme16.github.io/MakerSkillTree-Generator/) with the [Skill Tree Tool](https://josephlewis42.github.io/skilltreetool/#).  Huge thankyou to [@josephlewis42](https://github.com/josephlewis42/skilltreetool) for developing this tool, it's a huge time saver!
+* Peer reviewers can submit 'Zero fixes' reviews, where if they've looked over the content and found no improvements to make, they can still submit a peer review to confirm that it's been checked over.  This helps a lot in progressing the stages to finalizing a skill tree.  
 
 Peer reviewers may contribute this feedback as an issue or pull request with a fixed .svg in Github with 'Peer Review' in the title.  Peer reviewers can receive a contributor sticker in the mail if they wish.  If a skill tree has been peer reviewed twice, it is now ready for translation and indicates a high level of confidence in the content. 
 
