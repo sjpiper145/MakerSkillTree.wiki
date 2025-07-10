@@ -12,9 +12,13 @@ Using this workflow it avoids re-translating skill trees that are not polished o
 
 # Skill Tree Contributor Rewards
 
-If you'd like to contribute a new skill tree, bug fix, peer review or translation, you can receive a holographic contributor sticker in the mail as a thanks for your help.  
+If you contribute a bug fix, you can receive a holographic contributor sticker in the mail as a thanks for your help.  
 
 ![2024-07-24_18 25 18](https://github.com/user-attachments/assets/5a4a53af-27cc-4559-90b5-e9e21cd182aa)
+
+If you contribute a peer review or a complete skill tree, you can receive a gold and white exclusive contributor pin in the mail.  
+
+![2025-07-10 15 29 33-2-01](https://github.com/user-attachments/assets/9ebf6fba-19f5-4f42-b582-27a115afdedc)
 
 # How to Create a New Skill Tree 
 
