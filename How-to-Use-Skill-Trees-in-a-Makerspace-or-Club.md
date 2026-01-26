@@ -1,5 +1,5 @@
 
-<img width="1274" height="628" alt="Makerspace Kit-05" src="https://github.com/user-attachments/assets/d6b6e9a7-08ae-41bb-b2a7-fd274560aa64" />
+<img src="https://github.com/user-attachments/assets/d6b6e9a7-08ae-41bb-b2a7-fd274560aa64" />
 
 ## Skill trees are video game inspired templates you can use to track skill progression, in a variety of areas, from 3D printing to metalworking.  
 ### From beginner to Advanced
@@ -9,7 +9,7 @@ In an ideal Makerspace or learning space, there should be opportunities from beg
 Thanks to Jason Pettiaux for some of these great ideas and for inspiring the writing of this guide. 
  
 
-<img width="1241" height="316" alt="Makerspace Kit-01" src="https://github.com/user-attachments/assets/a0af6de0-c628-436f-bc66-42213613885b" />
+<img src="https://github.com/user-attachments/assets/a0af6de0-c628-436f-bc66-42213613885b" />
 
 An onboarding workflow, from prospective member to advanced club member. 
 
