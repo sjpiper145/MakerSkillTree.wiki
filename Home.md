@@ -8,6 +8,7 @@ Find out how to contribute and contributor rewards available.
 More detail on the design choices and concepts behind this project
 
 # 🤖[How to Use Skill Trees in a Club or Makerspace](https://github.com/sjpiper145/MakerSkillTree/wiki/How-to-Use-Skill-Trees-in-a-Makerspace-or-Club)
+Create new member packs with templates, build member skill walls and more ideas for how to use Skill Trees in a club or makerspace.
 
 # [📖 Teach Skill Tree Workshops](https://github.com/sjpiper145/MakerSkillTree/wiki/%F0%9F%93%96-Teach-Skill-Tree-Workshops)
 Get templates and ideas for teaching workshops using skill trees.
