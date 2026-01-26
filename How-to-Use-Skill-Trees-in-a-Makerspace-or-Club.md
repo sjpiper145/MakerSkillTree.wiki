@@ -16,12 +16,12 @@ An onboarding workflow, from prospective member to advanced club member.
 
 ### How to use a Skill Tree
  
-<img width="1165" height="1297" alt="Makerspace Kit-02" src="https://github.com/user-attachments/assets/9a0a7f69-e640-4e8c-bbf5-6297589f7bd8" />
+<img src="https://github.com/user-attachments/assets/9a0a7f69-e640-4e8c-bbf5-6297589f7bd8" />
 
 To use a Skill Tree, just color in the boxes you’ve already completed.  Start at the base in the basics, and work your way up to advanced.  Easily see your skill progress and identify skill gaps.  Get inspired to try new things, and mark future goals, goals to revisit and goals to swap.  
 ### Makerspace Skill Map
  
-<img width="1212" height="1235" alt="Makerspace Kit-03" src="https://github.com/user-attachments/assets/f194dda2-1fe3-437d-9cf9-d00c51b7ec3e" />
+<img src="https://github.com/user-attachments/assets/f194dda2-1fe3-437d-9cf9-d00c51b7ec3e" />
 
 
 There are currently over 70 skill areas covered by the Skill Trees repository, including a great variety of Makerspace skills in the Skill map above.  Depending on your Makerspace or club specialisation, there should be a good spread of skills covered for you to use already.  If not, consider creating and submitting a new skill tree or peer reviewing an existing one to contribute to the repository using the [Skill Tree Generator](https://schme16.github.io/MakerSkillTree-Generator/). 
@@ -31,21 +31,21 @@ Part of the motivation for joining a club or Makerspace is often the social expe
 
 ## Suggested ideas for Skill Tree Usage
 ### 1.	Add a printed skill tree to each piece of equipment
-<img width="621" height="621" alt="Makerspace Kit-04" src="https://github.com/user-attachments/assets/962ac49e-a2bb-4d7b-87cb-18af3da6b0be" />
+<img src="https://github.com/user-attachments/assets/962ac49e-a2bb-4d7b-87cb-18af3da6b0be" />
 
 
 This makes it easy for new members to get an idea of what might be a basic project and an advanced project, helping to choose something to make based on their level before they begin.  You could also put up the [Skill Trees Makerspace Poster](https://github.com/sjpiper145/MakerSkillTree/blob/main/Makerspace%20Skill%20Trees/Makerspace%20Poster.pdf) for more information on the project.    
  
 ### 2.	Create and give out a ‘New member’s pack’ 
  
-<img width="731" height="701" alt="Makerspace Kit-08" src="https://github.com/user-attachments/assets/8fcd4d9c-b130-4f48-9fa1-48c185ccd955" />
+<img src="https://github.com/user-attachments/assets/8fcd4d9c-b130-4f48-9fa1-48c185ccd955" />
 
 When someone new joins your space, you could provide a folder including information about the club, rules, how to participate and a range of skill trees based on the equipment in the space.  You could also include a member’s ‘Skill Sheet’ where they can plot their skill levels on a graph.  See printable PDF for a customizable kit for building [a new members pack](https://github.com/sjpiper145/MakerSkillTree/blob/main/Makerspace%20Skill%20Trees/Makerspace%20New%20Members%20Kit.pdf).  Consider having a variety of printed skill trees ready to go for the new member to 'mix and match' based on their preferred skills.  
 
 You may also consider giving each new member a copy of [Skill Seeker: Maker Edition](https://www.makerqueen.com.au/skill-seeker-book) (adults) or [Skill Seeker: Young Maker Edition](https://www.makerqueen.com.au/skill-seeker-book-2) (8-12 year olds) for a deluxe experience. 
 
 ### 3.	 Build a member’s Skill Wall 
-<img width="1307" height="1141" alt="Makerspace Kit-09" src="https://github.com/user-attachments/assets/8c12bab0-f2d7-4995-ba25-472f96ea029b" />
+<img src="https://github.com/user-attachments/assets/8c12bab0-f2d7-4995-ba25-472f96ea029b" />
 
 This makes it easy to see everyone’s skill levels at once by displaying an A4 or A5 page for every member.  Easily identify club experts, organise skill swaps and understand everyone’s goals.  Plus, find out the specific tiles members are seeking help with to speed up the skill development process.
   
