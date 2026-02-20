@@ -6,7 +6,7 @@
 
 In an ideal Makerspace or learning space, there should be opportunities from beginner to advanced level for upskilling.  If you’re in a volunteer space, you may notice that there is not as many advanced members as there should be, or potentially not enough new members coming in.  Cultivating great experiences at every stage is tricky, and once a new member is in the door with an open day or introductory workshop, **Skill Trees can help turn them into an Advanced Club Member**.   Consider using these ideas in your Makerspace to maximize the growth of your members and increase their skill sets.  
 
-Thanks to Jason Pettiaux for some of these great ideas and for inspiring the writing of this guide. 
+Thanks to [Jason Pettiaux](http://jasonpettiaux.com/) for some of these great ideas and for inspiring the writing of this guide. 
  
 
 <img src="https://github.com/user-attachments/assets/a0af6de0-c628-436f-bc66-42213613885b" />
