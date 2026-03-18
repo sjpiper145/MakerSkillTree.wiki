@@ -47,7 +47,7 @@ You may also consider giving each new member a copy of [Skill Seeker: Maker Edit
 ### 3.	 Build a member’s Skill Wall 
 <img src="https://github.com/user-attachments/assets/8c12bab0-f2d7-4995-ba25-472f96ea029b" />
 
-This makes it easy to see everyone’s skill levels at once by displaying an A4 or A5 page for every member.  Easily identify club experts, organise skill swaps and understand everyone’s goals.  Plus, find out the specific tiles members are seeking help with to speed up the skill development process.
+This makes it easy to see everyone’s skill levels at once by displaying an A4 or A5 page for every member.  Easily identify club experts, organise skill swaps and understand everyone’s goals.  Plus, find out the specific tiles members are seeking help with to speed up the skill development process.  Get a copy of this template in the [New Member's Kit](https://github.com/sjpiper145/MakerSkillTree/blob/main/Makerspace%20Skill%20Trees/Makerspace%20New%20Members%20Kit.pdf) template pack.
   
 ### 4.	Provide incentives for helping others
 Consider offering prizes for members who go above and beyond to help other members.  Someone who helps someone with one skill tile might receive a club sticker and work their way up to receiving club shirts and other merchandise.  This builds a culture of helping others and ‘giving first’.  
